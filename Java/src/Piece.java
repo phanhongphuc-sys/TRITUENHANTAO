@@ -1,8 +1,4 @@
-
-
 import java.awt.Color;
-
-
 
 public class Piece {
     public int row, col;
@@ -25,4 +21,3 @@ public class Piece {
         this.color = this.color.equals(CG.RED_COLOR) ? CG.BLUE_COLOR : CG.RED_COLOR;
     }
 }
-
